@@ -1,0 +1,25 @@
+{
+  "name": "@d3servelabs/pi-namefi",
+  "version": "0.1.0",
+  "description": "Namefi Instant: domain availability and public DNS tools for Pi. No sign-in needed.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Namefi by D3Serve Labs Inc.",
+  "homepage": "https://namefi.io",
+  "repository": { "type": "git", "url": "git+https://github.com/d3servelabs/namefi-pi-plugin.git" },
+  "bugs": { "url": "https://github.com/d3servelabs/namefi-pi-plugin/issues" },
+  "keywords": ["pi-package", "namefi", "domains", "dns", "mcp"],
+  "engines": { "node": ">=22.19.0" },
+  "publishConfig": { "access": "public" },
+  "files": ["extensions/", "lib/", "assets/", "README.md", "PUBLISHING.md", "CHANGELOG.md", "LICENSE"],
+  "pi": { "extensions": ["./extensions/namefi.ts"] },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test test/*.test.ts",
+    "check": "npm run typecheck && npm test",
+    "prepublishOnly": "npm run check"
+  },
+  "dependencies": { "@modelcontextprotocol/sdk": "^1.32.2" },
+  "peerDependencies": { "@earendil-works/pi-coding-agent": "*", "typebox": "*" },
+  "devDependencies": { "@earendil-works/pi-coding-agent": "1.8.0", "typebox": "1.4.8", "@types/node": "^22.0.0", "tsx": "^4.20.0", "typescript": "^5.9.0" }
+}
