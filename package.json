@@ -1,5 +1,5 @@
 {
-  "name": "@d3servelabs/pi-namefi",
+  "name": "@namefi/pi-namefi",
   "version": "0.1.0",
   "description": "Namefi Instant: domain availability and public DNS tools for Pi. No sign-in needed.",
   "type": "module",

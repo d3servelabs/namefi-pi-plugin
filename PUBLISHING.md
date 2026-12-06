@@ -1,6 +1,6 @@
 # Publish to npm
 
-Package: `@d3servelabs/pi-namefi` · initial version: `0.1.0`.
+Package: `@namefi/pi-namefi` · initial version: `0.1.0`.
 This package has been prepared for publication; it has not been published.
 The npm scope must be owned by the publishing account or grant it publish access.
 
@@ -18,7 +18,7 @@ not been tested.
    are reported as errors and that cancellation returns control.
 5. Authenticate to npm with `npm login` using an authorized publisher account.
 6. Run `npm publish --access public` and complete any npm 2FA prompt.
-7. Verify installation with `pi install npm:@d3servelabs/pi-namefi@0.1.0`.
+7. Verify installation with `pi install npm:@namefi/pi-namefi@0.1.0`.
 8. Verify discovery in https://pi.dev/packages. The `pi-package` keyword makes
    the package eligible; publishing does not guarantee immediate indexing.
 

@@ -8,7 +8,7 @@ available. Inspect public DNS records without an account, API key, or sign-in.
 Once published to npm:
 
 ```sh
-pi install npm:@d3servelabs/pi-namefi
+pi install npm:@namefi/pi-namefi
 ```
 
 Until then, install from GitHub:
